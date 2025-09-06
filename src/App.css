@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* App.css */
+body.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark {
+  background-color: #181818;
+  color: #ffffff;
+}
+
+/* Optional: apply theme to other elements */
+.navbar.dark {
+  background-color: #1e1e1e;
+}
+.navbar.light {
+  background-color: #f8f8f8;
+}
+
+body.dark .btn{
+    background-color: #333;
+    color: white;
+}
